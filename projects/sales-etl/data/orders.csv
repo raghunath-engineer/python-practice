@@ -1,0 +1,11 @@
+order_id,order_date,product,quantity,unit_price,city
+S1001,2026-12-01,Notebook,2,120.50,Hyderabad
+S1002,2026-12-01,Pen,10,15.00,Vijayawada
+S1003,2026-12-02,Desk Lamp,1,899.99,Hyderabad
+S1004,2026-12-02,Mouse,3,499.00,Chennai
+S1005,2026-12-03,Book,2,349.50,Bengaluru
+S1006,2026-12-03,Notebook,1,120.50, Hyderabad 
+S1001,2026-12-01,Notebook,2,120.50,Hyderabad
+S1007,2026-12-04,Keyboard,-1,700.00,Chennai
+S1008,2026-13-05,Pen,3,15.00,Vijayawada
+S1009,2026-12-05,,2,100.00,Hyderabad
