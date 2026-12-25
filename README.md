@@ -2,7 +2,12 @@
 
 A growing collection of Python exercises and small utilities focused on practical programming fundamentals.
 
-## Featured project: SHA-256 Hash Generator
+## Featured projects
+
+- [Sales Data ETL Pipeline](projects/sales-etl) — guided Python and SQLite batch ETL example with synthetic data, SQL reports, data-quality checks, and tests.
+- SHA-256 Hash Generator — foundational Python utility documented below.
+
+## SHA-256 Hash Generator
 
 `hashing_sha256.py` accepts text, encodes it as UTF-8, computes a SHA-256 digest using the Python standard library, and prints the hexadecimal result and its length.
 
@@ -43,6 +48,8 @@ SHA-256 produces a one-way digest; it does not encrypt text. Avoid entering pass
 ```text
 python-practice/
 ├── hashing_sha256.py
+├── projects/
+│   └── sales-etl/
 └── README.md
 ```
 
@@ -50,6 +57,6 @@ python-practice/
 
 - Practice reusable functions and tests
 - Explore Python file handling, CSV parsing, and data validation
-- Build a beginner-friendly data transformation pipeline
+- Extend the sales ETL learning project with new transformations and SQL joins
 
 [Return to my GitHub profile](https://github.com/raghunath-engineer)
