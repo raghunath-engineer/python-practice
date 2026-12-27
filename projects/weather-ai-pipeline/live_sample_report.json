@@ -1,0 +1,32 @@
+{
+  "source": "open_meteo",
+  "rows": [
+    {
+      "city": "Bengaluru",
+      "readings": 1,
+      "mean_temperature_c": 27.3,
+      "min_temperature_c": 27.3,
+      "max_temperature_c": 27.3,
+      "mean_humidity_pct": 46.0,
+      "latest_model_time_utc": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "city": "Chennai",
+      "readings": 1,
+      "mean_temperature_c": 28.5,
+      "min_temperature_c": 28.5,
+      "max_temperature_c": 28.5,
+      "mean_humidity_pct": 56.0,
+      "latest_model_time_utc": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "city": "Hyderabad",
+      "readings": 1,
+      "mean_temperature_c": 26.2,
+      "min_temperature_c": 26.2,
+      "max_temperature_c": 26.2,
+      "mean_humidity_pct": 40.0,
+      "latest_model_time_utc": "2026-12-26T06:00:00+00:00"
+    }
+  ]
+}
