@@ -4,6 +4,8 @@ A growing collection of Python exercises and small utilities focused on practica
 
 ## Featured projects
 
+- [Live Weather Data Pipeline + Local AI](projects/weather-ai-pipeline) — guided polling ETL project with public Open-Meteo weather, SQLite, SQL reports, nine tests, and an optional local AI adapter.
+
 - [Sales Data ETL Pipeline](projects/sales-etl) — guided Python and SQLite batch ETL example with synthetic data, SQL reports, data-quality checks, and tests.
 - SHA-256 Hash Generator — foundational Python utility documented below.
 
@@ -49,7 +51,8 @@ SHA-256 produces a one-way digest; it does not encrypt text. Avoid entering pass
 python-practice/
 ├── hashing_sha256.py
 ├── projects/
-│   └── sales-etl/
+│   ├── sales-etl/
+│   └── weather-ai-pipeline/
 └── README.md
 ```
 
